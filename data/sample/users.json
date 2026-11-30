@@ -1,0 +1,3 @@
+{"event_ts": "2026-11-01T10:00:00Z", "user": {"username": "sonya", "full_name": "Sony A", "country": "Canada"}, "events": ["login", "upload"]}
+{"event_ts": "2026-11-01T10:05:00Z", "user": {"username": "alexr", "full_name": "Alex R", "country": "Canada"}, "events": ["login"]}
+{"event_ts": "2026-11-01T10:09:00Z", "user": {"username": "priyak", "full_name": "Priya K", "country": "Canada"}, "events": ["login", "download", "logout"]}
